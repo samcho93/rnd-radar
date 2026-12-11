@@ -1,11 +1,10 @@
 {
- "updatedAt": "2026-12-11T10:03:33+09:00",
+ "updatedAt": "2026-12-11T10:59:59+09:00",
  "total": 16,
  "sources": {
   "기업마당": {
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "건너뜀: BIZINFO_KEY 없음",
    "note": "공식 API · 필드명은 가이드 기준, 첫 실행 확인 필요"
   },
   "과기정통부": {
