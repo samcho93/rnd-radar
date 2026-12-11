@@ -42,3 +42,10 @@ GitHub Actions(매일) → collector/collect.py → data/projects.json → 정�
 python3 collector/test_collect.py   # 파서·병합
 node test_match.js                  # 매칭 규칙
 ```
+
+## 즉시 수집 (앱 내 「지금 수집」 버튼)
+정적 웹앱은 외부 사이트를 직접 호출할 수 없으므로(CORS·API 키 노출), 버튼이 **내 저장소의 daily-collect 워크플로를 즉시 실행**하고 끝나면 결과를 불러옵니다(보통 1~2분).
+1. 우상단 ⚙ → 저장소(`소유자/이름`), 브랜치, 토큰 입력
+2. 토큰: GitHub → Settings → Developer settings → Fine-grained tokens → **이 저장소 하나만** 선택, 권한 **Actions: Read and write + Contents: Read-only**
+3. 「지금 수집」 클릭 → 진행 상태가 하단에 표시되고, 완료되면 목록이 갱신됩니다.
+토큰은 브라우저 localStorage에만 저장됩니다. 공용 PC에서는 쓰지 말고 ⚙에서 「토큰 삭제」를 누르세요.

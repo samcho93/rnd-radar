@@ -15,7 +15,7 @@
     <h1>R&amp;D 공고 레이더</h1>
     <p class="sub" id="updated">불러오는 중…</p>
   </div>
-  <button id="btnSources" class="ghost" title="수집 출처 상태">출처 상태</button>
+  <div class="hbtns"><button id="btnCollect" class="primary sm" title="지금 바로 공고 수집">지금 수집</button><button id="btnCfg" class="ghost" title="즉시 수집 설정" aria-label="즉시 수집 설정">⚙</button><button id="btnSources" class="ghost" title="수집 출처 상태">출처</button></div>
 </header>
 
 <div id="sampleBanner" class="banner" hidden>지금 보이는 공고는 <b>샘플 데이터</b>입니다. 일일 수집이 한 번 실행되면 실제 공고로 교체됩니다.</div>
@@ -107,6 +107,15 @@
   </section>
 </main>
 
+<dialog id="dlgCfg"><form method="dialog" id="cfgForm"><h2>즉시 수집 설정</h2>
+<p class="hint">「지금 수집」은 내 GitHub 저장소의 daily-collect 워크플로를 실행하고, 끝나면 결과를 불러옵니다. 토큰은 <b>이 기기 브라우저에만</b> 저장됩니다.</p>
+<label>저장소 (소유자/이름)<input id="cfgRepo" placeholder="samdori93/rnd-radar"></label>
+<label>브랜치<input id="cfgBranch" placeholder="main"></label>
+<label>GitHub 토큰 (Fine-grained)<input id="cfgToken" type="password" placeholder="github_pat_..." autocomplete="off"></label>
+<p class="hint">토큰은 <b>이 저장소 하나만</b> 선택하고 권한은 <b>Actions: Read and write</b>, <b>Contents: Read-only</b>만 주세요. 다른 권한이나 전체 저장소 권한은 주지 마세요.</p>
+<div class="row"><button type="button" id="cfgSave" class="primary">저장</button><button type="button" id="cfgClear" class="ghost danger">토큰 삭제</button></div>
+<button class="ghost" value="cancel">닫기</button></form></dialog>
+<div id="toast" class="toast" hidden></div>
 <dialog id="dlgSources"><form method="dialog"><h2>수집 출처 상태</h2><div id="sourcesBody"></div><button class="primary">닫기</button></form></dialog>
 
 <script src="match.js"></script>
