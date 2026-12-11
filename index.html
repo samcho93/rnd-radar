@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>R&D 공고 레이더</title>
+<meta name="theme-color" content="#1f4e79">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>R&amp;D 공고 레이더</h1>
+    <p class="sub" id="updated">불러오는 중…</p>
+  </div>
+  <button id="btnSources" class="ghost" title="수집 출처 상태">출처 상태</button>
+</header>
+
+<div id="sampleBanner" class="banner" hidden>지금 보이는 공고는 <b>샘플 데이터</b>입니다. 일일 수집이 한 번 실행되면 실제 공고로 교체됩니다.</div>
+<div id="profileBanner" class="banner info" hidden>프로필을 입력하면 내 자격과 관심 분야에 맞는 공고를 점수순으로 보여줍니다. <a href="#profile" data-go="profile">프로필 입력하기 →</a></div>
+
+<nav class="tabs" role="tablist">
+  <button data-tab="match" class="on">추천</button>
+  <button data-tab="all">전체</button>
+  <button data-tab="saved">저장 <span id="savedCount"></span></button>
+  <button data-tab="profile">내 프로필</button>
+</nav>
+
+<main>
+  <section id="view-list">
+    <div class="filters">
+      <input id="q" type="search" placeholder="공고 검색 (제목·기관·내용)">
+      <select id="fSource"><option value="">전체 출처</option></select>
+      <select id="fDead">
+        <option value="open">접수 중·예정</option>
+        <option value="soon">7일 이내 마감</option>
+        <option value="new">신규(최근 3일)</option>
+        <option value="all">마감 포함 전체</option>
+      </select>
+      <label class="chk"><input id="fRnd" type="checkbox" checked> R&amp;D만</label>
+      <label class="chk" id="hardWrap"><input id="fHard" type="checkbox"> 자격 불일치도 보기</label>
+    </div>
+    <p id="count" class="count"></p>
+    <ul id="list" class="cards"></ul>
+  </section>
+
+  <section id="view-profile" hidden>
+    <form id="profileForm" autocomplete="off">
+      <p class="hint">입력한 정보는 <b>이 기기의 브라우저에만 저장</b>되며 서버로 전송되지 않습니다. 비워둔 항목은 판정하지 않고 “확인 필요”로 표시합니다.</p>
+      <div class="meter"><div id="meterBar"></div><span id="meterText"></span></div>
+
+      <fieldset>
+        <legend>소속</legend>
+        <label>소속 유형
+          <select name="affiliationType">
+            <option value="">선택</option>
+            <option value="university">대학</option>
+            <option value="institute">출연연·연구기관</option>
+            <option value="company">기업</option>
+            <option value="other">기타(개인·병원 등)</option>
+          </select></label>
+        <label>학교·기관·회사명 <input name="org" placeholder="예: 한국폴리텍대학 분당융합기술교육원"></label>
+        <label>직위
+          <select name="position">
+            <option value="">선택</option>
+            <option value="prof_full">교수</option>
+            <option value="prof_assoc">부교수</option>
+            <option value="prof_assist">조교수·전임</option>
+            <option value="researcher">연구원·책임/선임</option>
+            <option value="postdoc">박사후연구원</option>
+            <option value="phd_student">박사과정</option>
+            <option value="master">석사과정</option>
+            <option value="undergrad">학부생</option>
+            <option value="ceo">기업 대표·임원</option>
+            <option value="other">기타</option>
+          </select></label>
+        <label>소재 지역(복수 선택)
+          <div id="regions" class="chips"></div></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>자격 조건 판정용</legend>
+        <label>박사학위 취득연도 <input name="phdYear" type="number" min="1980" max="2035" placeholder="예: 2018 (신진연구자 연차 판정)"></label>
+        <label>출생연도 <input name="birthYear" type="number" min="1940" max="2010" placeholder="예: 1990 (만 나이 조건 판정)"></label>
+        <label>성별 (여성 대상 공고 판정용, 선택)
+          <select name="gender"><option value="">선택 안 함</option><option value="female">여성</option><option value="male">남성</option></select></label>
+        <label>기업 설립연도 (기업 소속인 경우) <input name="foundedYear" type="number" min="1950" max="2035" placeholder="예: 2020 (업력 판정)"></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>연구 관심 분야</legend>
+        <label>관심 키워드 (쉼표로 구분) <textarea name="interests" rows="2" placeholder="예: 인공지능, 임베디드, 로봇, 스마트팩토리, 비전"></textarea></label>
+        <label>전공·세부 분야 (쉼표로 구분) <textarea name="fields" rows="2" placeholder="예: 컴퓨터비전, 머신러닝, 제어"></textarea></label>
+        <label>제외 키워드 <textarea name="exclude" rows="1" placeholder="예: 해양, 농업"></textarea></label>
+        <label>선호 출처 <div id="srcPrefs" class="chips"></div></label>
+      </fieldset>
+
+      <div class="row">
+        <button type="button" id="btnExport" class="ghost">프로필 내보내기</button>
+        <label class="ghost filebtn">가져오기<input type="file" id="fileImport" accept="application/json" hidden></label>
+        <button type="button" id="btnClear" class="ghost danger">프로필 지우기</button>
+      </div>
+      <button type="button" id="btnDone" class="primary">저장하고 추천 보기</button>
+    </form>
+  </section>
+</main>
+
+<dialog id="dlgSources"><form method="dialog"><h2>수집 출처 상태</h2><div id="sourcesBody"></div><button class="primary">닫기</button></form></dialog>
+
+<script src="match.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+name: daily-collect
+on:
+  schedule:
+    - cron: "0 21 * * *"   # 매일 06:00 KST
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: daily-collect
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r collector/requirements.txt
+      - run: python collector/collect.py
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          BIZINFO_KEY: ${{ secrets.BIZINFO_KEY }}
+          NRF_URL: ${{ vars.NRF_URL }}
+          NTIS_URL: ${{ vars.NTIS_URL }}
+      - name: Commit data
+        run: |
+          git config user.name "rnd-radar-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "data: $(date -u +%F) 공고 갱신"
+          git push
