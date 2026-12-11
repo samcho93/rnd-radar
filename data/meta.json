@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-11T06:00:00+09:00",
- "total": 7,
- "sample": true,
- "sources": {}
+ "updatedAt": "2026-12-11T10:03:33+09:00",
+ "total": 16,
+ "sources": {
+  "기업마당": {
+   "ok": false,
+   "count": 0,
+   "error": "건너뜀: BIZINFO_KEY 없음",
+   "note": "공식 API · 필드명은 가이드 기준, 첫 실행 확인 필요"
+  },
+  "과기정통부": {
+   "ok": true,
+   "count": 10,
+   "note": "공식 API · 필드명은 가이드 기준, 첫 실행 확인 필요"
+  },
+  "한국연구재단": {
+   "ok": true,
+   "count": 388,
+   "note": "HTML 파싱 · 주소/구조 변경 가능, 실패 시 NRF_URL 수정"
+  },
+  "NTIS": {
+   "ok": true,
+   "count": 14,
+   "note": "HTML 파싱 · 주소/구조 변경 가능, 실패 시 NTIS_URL 수정"
+  }
+ }
 }
