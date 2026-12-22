@@ -1,5 +1,56 @@
 [
  {
+  "id": "8f295a0394f6",
+  "source": "과기정통부",
+  "ministry": "과학기술정보통신부",
+  "agency": "기초연구진흥과",
+  "title": "2027년도 과학기술정보통신부 기초연구사업(집단연구) 신규과제 공모",
+  "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186930",
+  "posted": "2026-12-21",
+  "start": null,
+  "end": null,
+  "category": "",
+  "target": "",
+  "summary": "",
+  "rnd": true,
+  "firstSeen": "2026-12-22",
+  "lastSeen": "2026-12-22"
+ },
+ {
+  "id": "907c09c5237b",
+  "source": "과기정통부",
+  "ministry": "과학기술정보통신부",
+  "agency": "과학기술인공지능혁신과",
+  "title": "2026년도 AI 기반 대학 과학기술 혁신사업(자율실험실) 신규과제 선정결과 공고",
+  "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186929",
+  "posted": "2026-12-21",
+  "start": null,
+  "end": null,
+  "category": "",
+  "target": "",
+  "summary": "",
+  "rnd": true,
+  "firstSeen": "2026-12-22",
+  "lastSeen": "2026-12-22"
+ },
+ {
+  "id": "2d333f2184e2",
+  "source": "과기정통부",
+  "ministry": "과학기술정보통신부",
+  "agency": "원천기술과",
+  "title": "2026년 국제공동연구 신속지원사업 신규과제 선정결과 공고",
+  "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186928",
+  "posted": "2026-12-21",
+  "start": null,
+  "end": null,
+  "category": "",
+  "target": "",
+  "summary": "",
+  "rnd": true,
+  "firstSeen": "2026-12-22",
+  "lastSeen": "2026-12-22"
+ },
+ {
   "id": "062b66447709",
   "source": "과기정통부",
   "ministry": "과학기술정보통신부",
@@ -14,7 +65,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-19",
-  "lastSeen": "2026-12-21"
+  "lastSeen": "2026-12-22"
  },
  {
   "id": "f4b2655c51dc",
@@ -31,7 +82,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-19",
-  "lastSeen": "2026-12-21"
+  "lastSeen": "2026-12-22"
  },
  {
   "id": "4dfa039105e7",
@@ -48,7 +99,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-14",
-  "lastSeen": "2026-12-21"
+  "lastSeen": "2026-12-22"
  },
  {
   "id": "1e71fb598949",
@@ -65,7 +116,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-21"
+  "lastSeen": "2026-12-22"
  },
  {
   "id": "2ad712e44185",
@@ -82,7 +133,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-21"
+  "lastSeen": "2026-12-22"
  },
  {
   "id": "9843dbcbd6fc",
@@ -99,7 +150,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-21"
+  "lastSeen": "2026-12-22"
  },
  {
   "id": "490f758b0d12",
@@ -116,7 +167,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-21"
+  "lastSeen": "2026-12-22"
  },
  {
   "id": "fe920d112717",
@@ -133,7 +184,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-21"
+  "lastSeen": "2026-12-22"
  },
  {
   "id": "1b421e6ac3c9",
@@ -150,7 +201,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-21"
+  "lastSeen": "2026-12-22"
  },
  {
   "id": "a186387cf20e",
@@ -167,7 +218,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-21"
+  "lastSeen": "2026-12-22"
  },
  {
   "id": "51aedd520c0e",
@@ -184,24 +235,24 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-21"
+  "lastSeen": "2026-12-22"
  },
  {
   "id": "5bdddef885bc",
   "source": "NTIS",
   "ministry": "범부처",
   "agency": "NTIS 통합공고",
-  "title": "2027년도 농촌진흥청 농업과학기술 연구개발사업 신규과제 1차공모_(2027)과수수급안정기술고도화",
+  "title": "2027년 「AX실증밸리조성(RD) 」사업 신규지원대상 과제 통합 공고(지정공모)",
   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do",
   "posted": null,
-  "start": "2026-12-07",
-  "end": "2027-01-05",
+  "start": "2026-12-17",
+  "end": "2027-01-06",
   "category": "",
   "target": "",
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-21"
+  "lastSeen": "2026-12-22"
  },
  {
   "id": "e5d8c00ba962",
