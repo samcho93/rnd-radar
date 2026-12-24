@@ -1,5 +1,56 @@
 [
  {
+  "id": "a1e81aa52392",
+  "source": "과기정통부",
+  "ministry": "과학기술정보통신부",
+  "agency": "미주아시아협력담당관",
+  "title": "2026년도 한미 이공분야 학생 인력교류 프로그램(NSF IRES) 운영 지원사업 선정결과 공고",
+  "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186933",
+  "posted": "2026-12-24",
+  "start": null,
+  "end": null,
+  "category": "",
+  "target": "",
+  "summary": "",
+  "rnd": true,
+  "firstSeen": "2026-12-24",
+  "lastSeen": "2026-12-24"
+ },
+ {
+  "id": "76a0d8394444",
+  "source": "과기정통부",
+  "ministry": "과학기술정보통신부",
+  "agency": "첨단바이오기술과",
+  "title": "2027년도 첨단모달리티 CMC 기반기술 개발 및 활용지원 사업 신규과제 제1차 공고",
+  "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186932",
+  "posted": "2026-12-24",
+  "start": null,
+  "end": null,
+  "category": "",
+  "target": "",
+  "summary": "",
+  "rnd": true,
+  "firstSeen": "2026-12-24",
+  "lastSeen": "2026-12-24"
+ },
+ {
+  "id": "1cc0ae2b63a6",
+  "source": "과기정통부",
+  "ministry": "과학기술정보통신부",
+  "agency": "기초연구진흥과",
+  "title": "2027년도 국가연구소(NRL2.0) 지원사업 신규과제 공모",
+  "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186931",
+  "posted": "2026-12-23",
+  "start": null,
+  "end": null,
+  "category": "",
+  "target": "",
+  "summary": "",
+  "rnd": true,
+  "firstSeen": "2026-12-24",
+  "lastSeen": "2026-12-24"
+ },
+ {
   "id": "8f295a0394f6",
   "source": "과기정통부",
   "ministry": "과학기술정보통신부",
@@ -14,7 +65,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-22",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  {
   "id": "907c09c5237b",
@@ -31,7 +82,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-22",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  {
   "id": "2d333f2184e2",
@@ -48,7 +99,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-22",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  {
   "id": "062b66447709",
@@ -65,7 +116,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-19",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  {
   "id": "f4b2655c51dc",
@@ -82,7 +133,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-19",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  {
   "id": "4dfa039105e7",
@@ -99,24 +150,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-14",
-  "lastSeen": "2026-12-23"
- },
- {
-  "id": "1e71fb598949",
-  "source": "과기정통부",
-  "ministry": "과학기술정보통신부",
-  "agency": "과학기술인공지능혁신과",
-  "title": "「AI Co-Scientist Challenge Korea 2027」 대회 공고",
-  "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186922",
-  "posted": "2026-12-11",
-  "start": null,
-  "end": null,
-  "category": "",
-  "target": "",
-  "summary": "",
-  "rnd": true,
-  "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  {
   "id": "2ad712e44185",
@@ -133,7 +167,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  {
   "id": "9843dbcbd6fc",
@@ -150,7 +184,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  {
   "id": "490f758b0d12",
@@ -167,7 +201,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  {
   "id": "fe920d112717",
@@ -184,7 +218,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  {
   "id": "1b421e6ac3c9",
@@ -201,7 +235,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  {
   "id": "a186387cf20e",
@@ -218,7 +252,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  {
   "id": "51aedd520c0e",
@@ -235,7 +269,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  {
   "id": "5bdddef885bc",
@@ -252,6 +286,23 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
+  "lastSeen": "2026-12-24"
+ },
+ {
+  "id": "1e71fb598949",
+  "source": "과기정통부",
+  "ministry": "과학기술정보통신부",
+  "agency": "과학기술인공지능혁신과",
+  "title": "「AI Co-Scientist Challenge Korea 2027」 대회 공고",
+  "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186922",
+  "posted": "2026-12-11",
+  "start": null,
+  "end": null,
+  "category": "",
+  "target": "",
+  "summary": "",
+  "rnd": true,
+  "firstSeen": "2026-12-12",
   "lastSeen": "2026-12-23"
  },
  {
