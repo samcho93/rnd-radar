@@ -1,5 +1,56 @@
 [
  {
+  "id": "cd021c8ea2b5",
+  "source": "과기정통부",
+  "ministry": "과학기술정보통신부",
+  "agency": "인공지능기술기반정책과",
+  "title": "2027년도「AI컴퓨팅자원」 운영기관 모집 공고",
+  "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186936",
+  "posted": "2026-12-24",
+  "start": null,
+  "end": null,
+  "category": "",
+  "target": "",
+  "summary": "",
+  "rnd": true,
+  "firstSeen": "2026-12-25",
+  "lastSeen": "2026-12-25"
+ },
+ {
+  "id": "429a31bc46ab",
+  "source": "과기정통부",
+  "ministry": "과학기술정보통신부",
+  "agency": "첨단바이오기술과",
+  "title": "2027년도 치매의료기술연구개발사업 1차 신규과제 공모",
+  "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186934",
+  "posted": "2026-12-24",
+  "start": null,
+  "end": null,
+  "category": "",
+  "target": "",
+  "summary": "",
+  "rnd": true,
+  "firstSeen": "2026-12-25",
+  "lastSeen": "2026-12-25"
+ },
+ {
+  "id": "7268371a4e14",
+  "source": "과기정통부",
+  "ministry": "과학기술정보통신부",
+  "agency": "첨단바이오기술과",
+  "title": "2027년도 바이오의료기술개발사업 신규과제 제1차 공모",
+  "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186935",
+  "posted": "2026-12-24",
+  "start": null,
+  "end": null,
+  "category": "",
+  "target": "",
+  "summary": "",
+  "rnd": true,
+  "firstSeen": "2026-12-25",
+  "lastSeen": "2026-12-25"
+ },
+ {
   "id": "a1e81aa52392",
   "source": "과기정통부",
   "ministry": "과학기술정보통신부",
@@ -14,7 +65,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-24"
+  "lastSeen": "2026-12-25"
  },
  {
   "id": "76a0d8394444",
@@ -31,7 +82,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-24"
+  "lastSeen": "2026-12-25"
  },
  {
   "id": "1cc0ae2b63a6",
@@ -48,7 +99,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-24"
+  "lastSeen": "2026-12-25"
  },
  {
   "id": "8f295a0394f6",
@@ -65,7 +116,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-22",
-  "lastSeen": "2026-12-24"
+  "lastSeen": "2026-12-25"
  },
  {
   "id": "907c09c5237b",
@@ -82,7 +133,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-22",
-  "lastSeen": "2026-12-24"
+  "lastSeen": "2026-12-25"
  },
  {
   "id": "2d333f2184e2",
@@ -99,7 +150,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-22",
-  "lastSeen": "2026-12-24"
+  "lastSeen": "2026-12-25"
  },
  {
   "id": "062b66447709",
@@ -167,7 +218,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-24"
+  "lastSeen": "2026-12-25"
  },
  {
   "id": "9843dbcbd6fc",
@@ -184,7 +235,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-24"
+  "lastSeen": "2026-12-25"
  },
  {
   "id": "490f758b0d12",
@@ -201,7 +252,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-24"
+  "lastSeen": "2026-12-25"
  },
  {
   "id": "fe920d112717",
@@ -218,7 +269,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-24"
+  "lastSeen": "2026-12-25"
  },
  {
   "id": "1b421e6ac3c9",
@@ -235,7 +286,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-24"
+  "lastSeen": "2026-12-25"
  },
  {
   "id": "a186387cf20e",
@@ -252,7 +303,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-24"
+  "lastSeen": "2026-12-25"
  },
  {
   "id": "51aedd520c0e",
@@ -269,7 +320,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-24"
+  "lastSeen": "2026-12-25"
  },
  {
   "id": "5bdddef885bc",
@@ -286,7 +337,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-24"
+  "lastSeen": "2026-12-25"
  },
  {
   "id": "1e71fb598949",
