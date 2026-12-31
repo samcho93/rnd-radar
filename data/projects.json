@@ -1,5 +1,73 @@
 [
  {
+  "id": "368f04f94615",
+  "source": "과기정통부",
+  "ministry": "과학기술정보통신부",
+  "agency": "인공지능데이터진흥과",
+  "title": "2027년 AI 청년창업기업 동반성장 바우처 지원사업공급기업 모집 공고",
+  "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186943",
+  "posted": "2026-12-30",
+  "start": null,
+  "end": null,
+  "category": "",
+  "target": "",
+  "summary": "",
+  "rnd": true,
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31"
+ },
+ {
+  "id": "860e93561b56",
+  "source": "과기정통부",
+  "ministry": "과학기술정보통신부",
+  "agency": "인공지능데이터진흥과",
+  "title": "2027년 AI바우처 지원사업 공급기업 모집 공고",
+  "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186942",
+  "posted": "2026-12-30",
+  "start": null,
+  "end": null,
+  "category": "",
+  "target": "",
+  "summary": "",
+  "rnd": true,
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31"
+ },
+ {
+  "id": "73af8376c0c3",
+  "source": "과기정통부",
+  "ministry": "과학기술정보통신부",
+  "agency": "인공지능데이터진흥과",
+  "title": "2027년 AX 원스톱 바우처 지원사업 공급기업 (AX솔루션 및 클라우드 인프라 분야) 모집 공고",
+  "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186941",
+  "posted": "2026-12-30",
+  "start": null,
+  "end": null,
+  "category": "",
+  "target": "",
+  "summary": "",
+  "rnd": true,
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31"
+ },
+ {
+  "id": "ed8ca56e91dd",
+  "source": "과기정통부",
+  "ministry": "과학기술정보통신부",
+  "agency": "인공지능데이터진흥과",
+  "title": "2027년 중소기업 클라우드 서비스 보급·확산 지원사업 공급기업(컨설팅 포함) 모집 공고",
+  "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186940",
+  "posted": "2026-12-30",
+  "start": null,
+  "end": null,
+  "category": "",
+  "target": "",
+  "summary": "",
+  "rnd": true,
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31"
+ },
+ {
   "id": "c0131d5bc0f4",
   "source": "과기정통부",
   "ministry": "과학기술정보통신부",
@@ -14,7 +82,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-30",
-  "lastSeen": "2026-12-30"
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "19dfc8cb9bd1",
@@ -31,7 +99,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-30",
-  "lastSeen": "2026-12-30"
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "e2308a11c457",
@@ -48,7 +116,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-29",
-  "lastSeen": "2026-12-30"
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "cd021c8ea2b5",
@@ -65,7 +133,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-30"
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "429a31bc46ab",
@@ -82,7 +150,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-30"
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "7268371a4e14",
@@ -99,7 +167,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-30"
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "a1e81aa52392",
@@ -269,7 +337,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-30"
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "9843dbcbd6fc",
@@ -286,7 +354,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-30"
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "490f758b0d12",
@@ -303,7 +371,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-30"
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "fe920d112717",
@@ -320,7 +388,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-30"
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "1b421e6ac3c9",
@@ -337,7 +405,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-30"
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "a186387cf20e",
@@ -354,7 +422,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-30"
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "51aedd520c0e",
@@ -371,7 +439,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-30"
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "5bdddef885bc",
@@ -388,7 +456,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-30"
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "1e71fb598949",
