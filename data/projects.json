@@ -1,5 +1,39 @@
 [
  {
+  "id": "1c4d621fb145",
+  "source": "과기정통부",
+  "ministry": "과학기술정보통신부",
+  "agency": "인공지능기술기반정책과",
+  "title": "「2027년 AI컴퓨팅 자원 운용지원 사업」 GPU 사용자 모집(27-1차)",
+  "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186945",
+  "posted": "2026-12-31",
+  "start": null,
+  "end": null,
+  "category": "",
+  "target": "",
+  "summary": "",
+  "rnd": true,
+  "firstSeen": "2027-01-01",
+  "lastSeen": "2027-01-01"
+ },
+ {
+  "id": "2cdc4132d847",
+  "source": "과기정통부",
+  "ministry": "과학기술정보통신부",
+  "agency": "인공지능기술기반정책과",
+  "title": "「프론티어AI 사업(민관 출자)」 민간참여자 공모 공고",
+  "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186944",
+  "posted": "2026-12-31",
+  "start": null,
+  "end": null,
+  "category": "",
+  "target": "",
+  "summary": "",
+  "rnd": true,
+  "firstSeen": "2027-01-01",
+  "lastSeen": "2027-01-01"
+ },
+ {
   "id": "368f04f94615",
   "source": "과기정통부",
   "ministry": "과학기술정보통신부",
@@ -14,7 +48,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-31",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "860e93561b56",
@@ -31,7 +65,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-31",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "73af8376c0c3",
@@ -48,7 +82,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-31",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "ed8ca56e91dd",
@@ -65,7 +99,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-31",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "c0131d5bc0f4",
@@ -82,7 +116,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-30",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "19dfc8cb9bd1",
@@ -99,7 +133,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-30",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "e2308a11c457",
@@ -116,7 +150,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-29",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "cd021c8ea2b5",
@@ -133,7 +167,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "429a31bc46ab",
@@ -337,7 +371,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "9843dbcbd6fc",
@@ -354,7 +388,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "490f758b0d12",
@@ -371,7 +405,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "fe920d112717",
@@ -388,7 +422,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "1b421e6ac3c9",
@@ -405,7 +439,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "a186387cf20e",
@@ -422,7 +456,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "51aedd520c0e",
@@ -439,7 +473,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "5bdddef885bc",
@@ -456,7 +490,7 @@
   "summary": "",
   "rnd": true,
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "1e71fb598949",
